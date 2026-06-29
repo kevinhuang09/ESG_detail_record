@@ -1,0 +1,51 @@
+id,promise_status,verification_timeline,evidence_status,evidence_quality
+test_0000,No,already,No,Clear
+test_0001,Yes,within_2_years,Yes,Misleading
+test_0002,Yes,more_than_5_years,Yes,N/A
+test_0003,Yes,within_2_years,Yes,Misleading
+test_0004,Yes,within_2_years,No,N/A
+test_0005,No,N/A,N/A,N/A
+test_0006,No,N/A,N/A,N/A
+test_0007,Yes,within_2_years,No,Not Clear
+test_0008,No,N/A,N/A,N/A
+test_0009,Yes,within_2_years,No,Clear
+test_0010,Yes,more_than_5_years,Yes,Not Clear
+test_0011,Yes,N/A,N/A,N/A
+test_0012,No,N/A,N/A,Not Clear
+test_0013,Yes,more_than_5_years,Yes,Clear
+test_0014,Yes,between_2_and_5_years,No,Not Clear
+test_0015,No,already,Yes,Not Clear
+test_0016,Yes,between_2_and_5_years,Yes,Clear
+test_0017,Yes,more_than_5_years,No,N/A
+test_0018,No,N/A,N/A,Clear
+test_0019,Yes,between_2_and_5_years,No,Clear
+test_0020,No,N/A,N/A,N/A
+test_0021,Yes,within_2_years,Yes,Misleading
+test_0022,No,N/A,N/A,Not Clear
+test_0023,No,N/A,N/A,Not Clear
+test_0024,Yes,N/A,N/A,N/A
+test_0025,Yes,between_2_and_5_years,Yes,Clear
+test_0026,Yes,between_2_and_5_years,No,Not Clear
+test_0027,Yes,within_2_years,No,N/A
+test_0028,No,N/A,N/A,N/A
+test_0029,No,N/A,N/A,Clear
+test_0030,No,N/A,N/A,N/A
+test_0031,No,between_2_and_5_years,Yes,Misleading
+test_0032,Yes,N/A,N/A,N/A
+test_0033,No,N/A,N/A,N/A
+test_0034,No,N/A,N/A,N/A
+test_0035,No,N/A,N/A,Clear
+test_0036,Yes,within_2_years,No,Clear
+test_0037,Yes,already,Yes,Clear
+test_0038,Yes,more_than_5_years,Yes,Not Clear
+test_0039,No,N/A,N/A,Clear
+test_0040,No,N/A,N/A,N/A
+test_0041,No,N/A,N/A,N/A
+test_0042,No,already,No,N/A
+test_0043,No,N/A,N/A,N/A
+test_0044,Yes,between_2_and_5_years,No,Clear
+test_0045,Yes,N/A,N/A,Not Clear
+test_0046,Yes,between_2_and_5_years,Yes,Misleading
+test_0047,Yes,between_2_and_5_years,Yes,Clear
+test_0048,No,N/A,N/A,Misleading
+test_0049,Yes,already,No,Not Clear
